@@ -1,0 +1,1402 @@
+{
+  "props:0": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £862568.0 per month, located in postcode E1 6AB, nearest station is Bow Road Station at 1.5 km. (Last updated: 14 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "0"
+    }
+  },
+  "props:1": {
+    "text": "'3-bed flat in Hackney' has 3 bedrooms, priced at £530536.0 per month, located in postcode E2 1AB, nearest station is Brixton Station at 5.5 km. (Last updated: 17 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "1"
+    }
+  },
+  "props:2": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £548540.0 per month, located in postcode E3 3AB, nearest station is Brixton Station at 4.8 km. (Last updated: 27 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "2"
+    }
+  },
+  "props:3": {
+    "text": "'3-bed flat in Hackney' has 3 bedrooms, priced at £513334.0 per month, located in postcode E4 3AB, nearest station is Bayswater Station at 1.0 km. (Last updated: 28 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "3"
+    }
+  },
+  "props:4": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £982654.0 per month, located in postcode E5 7AB, nearest station is Brixton Station at 6.0 km. (Last updated: 20 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "4"
+    }
+  },
+  "props:5": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £595482.0 per month, located in postcode E6 1AB, nearest station is East Finchley Station at 1.3 km. (Last updated: 13 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "5"
+    }
+  },
+  "props:6": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £506678.0 per month, located in postcode E7 8AB, nearest station is Brixton Station at 3.8 km. (Last updated: 10 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "6"
+    }
+  },
+  "props:7": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £436817.0 per month, located in postcode E8 6AB, nearest station is Arsenal at 1.3 km. (Last updated: 05 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "7"
+    }
+  },
+  "props:8": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £360208.0 per month, located in postcode E9 3AB, nearest station is Balham Station  / Balham Station Road at 5.6 km. (Last updated: 09 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "8"
+    }
+  },
+  "props:9": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £954969.0 per month, located in postcode E10 5AB, nearest station is Finsbury Park Station at 3.2 km. (Last updated: 05 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "9"
+    }
+  },
+  "props:10": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £1068966.0 per month, located in postcode E11 2AB, nearest station is Finsbury Park Station at 3.7 km. (Last updated: 01 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "10"
+    }
+  },
+  "props:11": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £833542.0 per month, located in postcode E12 1AB, nearest station is Bromley By Bow Station at 1.2 km. (Last updated: 11 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "11"
+    }
+  },
+  "props:12": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £633910.0 per month, located in postcode E13 8AB, nearest station is Colliers Wood Station at 0.8 km. (Last updated: 11 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "12"
+    }
+  },
+  "props:13": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £1325708.0 per month, located in postcode E14 9AB, nearest station is Balham Station  / Balham Station Road at 5.5 km. (Last updated: 16 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "13"
+    }
+  },
+  "props:14": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £501903.0 per month, located in postcode E15 8AB, nearest station is Brixton Station at 3.3 km. (Last updated: 27 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "14"
+    }
+  },
+  "props:15": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £552095.0 per month, located in postcode E16 7AB, nearest station is Cannon Street Station at 1.0 km. (Last updated: 11 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "15"
+    }
+  },
+  "props:16": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £393861.0 per month, located in postcode E17 7AB, nearest station is Colliers Wood Station at 3.9 km. (Last updated: 20 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "16"
+    }
+  },
+  "props:17": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £704136.0 per month, located in postcode E18 4AB, nearest station is Highgate Station at 0.7 km. (Last updated: 10 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "17"
+    }
+  },
+  "props:18": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £594741.0 per month, located in postcode E19 7AB, nearest station is Brixton Station at 2.4 km. (Last updated: 16 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "18"
+    }
+  },
+  "props:19": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £706597.0 per month, located in postcode E20 5AB, nearest station is Angel Station at 1.9 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "19"
+    }
+  },
+  "props:20": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £556779.0 per month, located in postcode E1 2AB, nearest station is Bounds Green Station at 0.8 km. (Last updated: 19 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "20"
+    }
+  },
+  "props:21": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £813912.0 per month, located in postcode E2 5AB, nearest station is Clapham Common Station at 1.2 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "21"
+    }
+  },
+  "props:22": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £999237.0 per month, located in postcode E3 5AB, nearest station is Angel Station at 1.0 km. (Last updated: 09 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "22"
+    }
+  },
+  "props:23": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £462026.0 per month, located in postcode E4 7AB, nearest station is Colliers Wood Station at 1.9 km. (Last updated: 02 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "23"
+    }
+  },
+  "props:24": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £361848.0 per month, located in postcode E5 9AB, nearest station is Gloucester Road Station at 0.8 km. (Last updated: 24 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "24"
+    }
+  },
+  "props:25": {
+    "text": "'3-bed flat in Southwark' has 3 bedrooms, priced at £576322.0 per month, located in postcode E6 9AB, nearest station is Finsbury Park Station at 3.1 km. (Last updated: 17 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "25"
+    }
+  },
+  "props:26": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £475707.0 per month, located in postcode E7 2AB, nearest station is Camden Town Station at 0.3 km. (Last updated: 03 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "26"
+    }
+  },
+  "props:27": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £473560.0 per month, located in postcode E8 2AB, nearest station is Barbican Station at 0.7 km. (Last updated: 31 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "27"
+    }
+  },
+  "props:28": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £989304.0 per month, located in postcode E9 9AB, nearest station is Canary Wharf Station at 1.0 km. (Last updated: 15 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "28"
+    }
+  },
+  "props:29": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £501070.0 per month, located in postcode E10 6AB, nearest station is Angel Station at 1.9 km. (Last updated: 12 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "29"
+    }
+  },
+  "props:30": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £387575.0 per month, located in postcode E11 6AB, nearest station is Camden Town Station at 0.4 km. (Last updated: 09 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "30"
+    }
+  },
+  "props:31": {
+    "text": "'2-bed flat in Islington' has 2 bedrooms, priced at £490493.0 per month, located in postcode E12 3AB, nearest station is Colliers Wood Station at 3.5 km. (Last updated: 29 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "31"
+    }
+  },
+  "props:32": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £675658.0 per month, located in postcode E13 9AB, nearest station is Colliers Wood Station at 1.3 km. (Last updated: 04 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "32"
+    }
+  },
+  "props:33": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £438399.0 per month, located in postcode E14 6AB, nearest station is East Finchley Station at 1.0 km. (Last updated: 09 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "33"
+    }
+  },
+  "props:34": {
+    "text": "'3-bed flat in Hackney' has 3 bedrooms, priced at £629749.0 per month, located in postcode E15 2AB, nearest station is Brixton Station at 5.8 km. (Last updated: 20 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "34"
+    }
+  },
+  "props:35": {
+    "text": "'3-bed flat in Southwark' has 3 bedrooms, priced at £446800.0 per month, located in postcode E16 2AB, nearest station is Bethnal Green Station at 4.4 km. (Last updated: 17 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "35"
+    }
+  },
+  "props:36": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £382464.0 per month, located in postcode E17 9AB, nearest station is Bermondsey Station at 1.7 km. (Last updated: 28 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "36"
+    }
+  },
+  "props:37": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £568416.0 per month, located in postcode E18 8AB, nearest station is Charing Cross Station at 0.3 km. (Last updated: 23 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "37"
+    }
+  },
+  "props:38": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £551576.0 per month, located in postcode E19 3AB, nearest station is Caledonian Road Station at 1.1 km. (Last updated: 20 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "38"
+    }
+  },
+  "props:39": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £487546.0 per month, located in postcode E20 4AB, nearest station is Clapham Common Station at 0.6 km. (Last updated: 06 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "39"
+    }
+  },
+  "props:40": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £625407.0 per month, located in postcode E1 6AB, nearest station is Gants Hill Station at 6.3 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "40"
+    }
+  },
+  "props:41": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £470719.0 per month, located in postcode E2 3AB, nearest station is Finsbury Park Station at 4.3 km. (Last updated: 06 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "41"
+    }
+  },
+  "props:42": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £651424.0 per month, located in postcode E3 4AB, nearest station is Golders Green Station at 0.9 km. (Last updated: 06 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "42"
+    }
+  },
+  "props:43": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £530068.0 per month, located in postcode E4 4AB, nearest station is Bow Road Station at 1.0 km. (Last updated: 12 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "43"
+    }
+  },
+  "props:44": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £591382.0 per month, located in postcode E5 7AB, nearest station is Bermondsey Station at 2.3 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "44"
+    }
+  },
+  "props:45": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £420072.0 per month, located in postcode E6 2AB, nearest station is Bow Road Station at 2.9 km. (Last updated: 28 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "45"
+    }
+  },
+  "props:46": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £614357.0 per month, located in postcode E7 9AB, nearest station is Finsbury Park Station at 2.8 km. (Last updated: 13 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "46"
+    }
+  },
+  "props:47": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £473685.0 per month, located in postcode E8 7AB, nearest station is Finchley Road Station at 1.2 km. (Last updated: 22 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "47"
+    }
+  },
+  "props:48": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £704580.0 per month, located in postcode E9 9AB, nearest station is Brixton Station at 1.3 km. (Last updated: 15 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "48"
+    }
+  },
+  "props:49": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £594259.0 per month, located in postcode E10 6AB, nearest station is Finsbury Park Station at 4.4 km. (Last updated: 04 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "49"
+    }
+  },
+  "props:50": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £952274.0 per month, located in postcode E11 7AB, nearest station is Clapham North Station at 1.7 km. (Last updated: 23 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "50"
+    }
+  },
+  "props:51": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £480839.0 per month, located in postcode E12 2AB, nearest station is Colliers Wood Station at 0.8 km. (Last updated: 04 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "51"
+    }
+  },
+  "props:52": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £587126.0 per month, located in postcode E13 7AB, nearest station is Barbican Station at 0.6 km. (Last updated: 11 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "52"
+    }
+  },
+  "props:53": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £823139.0 per month, located in postcode E14 8AB, nearest station is Balham Station  / Balham Station Road at 3.0 km. (Last updated: 18 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "53"
+    }
+  },
+  "props:54": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £425036.0 per month, located in postcode E15 2AB, nearest station is Canary Wharf Station at 4.7 km. (Last updated: 09 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "54"
+    }
+  },
+  "props:55": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £819841.0 per month, located in postcode E16 4AB, nearest station is Colliers Wood Station at 1.5 km. (Last updated: 28 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "55"
+    }
+  },
+  "props:56": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £394475.0 per month, located in postcode E17 6AB, nearest station is Finsbury Park Station at 3.6 km. (Last updated: 17 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "56"
+    }
+  },
+  "props:57": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £984138.0 per month, located in postcode E18 2AB, nearest station is Balham Station  / Balham Station Road at 0.5 km. (Last updated: 09 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "57"
+    }
+  },
+  "props:58": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £727915.0 per month, located in postcode E19 5AB, nearest station is Finchley Road Station at 1.6 km. (Last updated: 12 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "58"
+    }
+  },
+  "props:59": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £440826.0 per month, located in postcode E20 4AB, nearest station is Balham Station  / Balham Station Road at 4.4 km. (Last updated: 21 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "59"
+    }
+  },
+  "props:60": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £531322.0 per month, located in postcode E1 8AB, nearest station is Bethnal Green Station at 0.7 km. (Last updated: 26 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "60"
+    }
+  },
+  "props:61": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £621053.0 per month, located in postcode E2 9AB, nearest station is Bromley By Bow Station at 0.2 km. (Last updated: 23 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "61"
+    }
+  },
+  "props:62": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £1079974.0 per month, located in postcode E3 3AB, nearest station is Highgate Station at 1.8 km. (Last updated: 06 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "62"
+    }
+  },
+  "props:63": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £568199.0 per month, located in postcode E4 5AB, nearest station is East Finchley Station at 0.7 km. (Last updated: 04 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "63"
+    }
+  },
+  "props:64": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £597549.0 per month, located in postcode E5 6AB, nearest station is Brixton Station at 4.5 km. (Last updated: 22 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "64"
+    }
+  },
+  "props:65": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £783602.0 per month, located in postcode E6 1AB, nearest station is Clapham South Station at 1.3 km. (Last updated: 15 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "65"
+    }
+  },
+  "props:66": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £425401.0 per month, located in postcode E7 1AB, nearest station is Clapham North Station at 0.4 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "66"
+    }
+  },
+  "props:67": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £822755.0 per month, located in postcode E8 2AB, nearest station is East Putney Station at 2.1 km. (Last updated: 21 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "67"
+    }
+  },
+  "props:68": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £561031.0 per month, located in postcode E9 5AB, nearest station is Gants Hill Station at 4.8 km. (Last updated: 13 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "68"
+    }
+  },
+  "props:69": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £576157.0 per month, located in postcode E10 5AB, nearest station is Brixton Station at 0.8 km. (Last updated: 28 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "69"
+    }
+  },
+  "props:70": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £603172.0 per month, located in postcode E11 9AB, nearest station is Archway Station at 1.3 km. (Last updated: 18 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "70"
+    }
+  },
+  "props:71": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £415976.0 per month, located in postcode E12 9AB, nearest station is Chalk Farm Station at 0.4 km. (Last updated: 02 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "71"
+    }
+  },
+  "props:72": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £574158.0 per month, located in postcode E13 7AB, nearest station is Canary Wharf Station at 5.2 km. (Last updated: 22 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "72"
+    }
+  },
+  "props:73": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £440789.0 per month, located in postcode E14 8AB, nearest station is Fulham Broadway Station at 1.0 km. (Last updated: 23 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "73"
+    }
+  },
+  "props:74": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £451913.0 per month, located in postcode E15 9AB, nearest station is Brixton Station at 2.9 km. (Last updated: 21 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "74"
+    }
+  },
+  "props:75": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £638240.0 per month, located in postcode E16 4AB, nearest station is Brixton Station at 9.9 km. (Last updated: 15 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "75"
+    }
+  },
+  "props:76": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £396570.0 per month, located in postcode E17 3AB, nearest station is Finchley Road Station at 0.8 km. (Last updated: 28 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "76"
+    }
+  },
+  "props:77": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £810437.0 per month, located in postcode E18 4AB, nearest station is Bow Road Station at 2.1 km. (Last updated: 28 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "77"
+    }
+  },
+  "props:78": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £830752.0 per month, located in postcode E19 1AB, nearest station is Highgate Station at 1.4 km. (Last updated: 27 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "78"
+    }
+  },
+  "props:79": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £528135.0 per month, located in postcode E20 8AB, nearest station is Highgate Station at 0.7 km. (Last updated: 26 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "79"
+    }
+  },
+  "props:80": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £929678.0 per month, located in postcode E1 6AB, nearest station is Finsbury Park Station at 1.2 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "80"
+    }
+  },
+  "props:81": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £417800.0 per month, located in postcode E2 7AB, nearest station is Finsbury Park Station at 3.4 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "81"
+    }
+  },
+  "props:82": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £469288.0 per month, located in postcode E3 7AB, nearest station is Finsbury Park Station at 4.5 km. (Last updated: 11 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "82"
+    }
+  },
+  "props:83": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £389570.0 per month, located in postcode E4 1AB, nearest station is Balham Station  / Balham Station Road at 2.4 km. (Last updated: 06 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "83"
+    }
+  },
+  "props:84": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £596821.0 per month, located in postcode E5 5AB, nearest station is Fulham Broadway Station at 1.4 km. (Last updated: 11 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "84"
+    }
+  },
+  "props:85": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £599095.0 per month, located in postcode E6 5AB, nearest station is Brixton Station at 9.9 km. (Last updated: 20 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "85"
+    }
+  },
+  "props:86": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £457645.0 per month, located in postcode E7 1AB, nearest station is Green Park Station at 0.4 km. (Last updated: 19 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "86"
+    }
+  },
+  "props:87": {
+    "text": "'2-bed flat in Tower Hamlets' has 2 bedrooms, priced at £605306.0 per month, located in postcode E8 3AB, nearest station is Bromley By Bow Station at 0.1 km. (Last updated: 21 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "87"
+    }
+  },
+  "props:88": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £474963.0 per month, located in postcode E9 4AB, nearest station is Clapham Common Station at 1.4 km. (Last updated: 18 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "88"
+    }
+  },
+  "props:89": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £442891.0 per month, located in postcode E10 7AB, nearest station is Colliers Wood Station at 5.4 km. (Last updated: 03 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "89"
+    }
+  },
+  "props:90": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £501127.0 per month, located in postcode E11 1AB, nearest station is Bounds Green Station at 4.6 km. (Last updated: 01 Oct 2025)",
+    "meta": {
+      "source": "props",
+      "id": "90"
+    }
+  },
+  "props:91": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £720222.0 per month, located in postcode E12 5AB, nearest station is Edgware Road Station  / Bakerloo Line at 0.8 km. (Last updated: 23 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "91"
+    }
+  },
+  "props:92": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £854870.0 per month, located in postcode E13 9AB, nearest station is Barbican Station at 0.6 km. (Last updated: 08 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "92"
+    }
+  },
+  "props:93": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £593994.0 per month, located in postcode E14 2AB, nearest station is Hyde Park Corner Station at 0.3 km. (Last updated: 24 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "93"
+    }
+  },
+  "props:94": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £453282.0 per month, located in postcode E15 6AB, nearest station is Finchley Central at 1.4 km. (Last updated: 13 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "94"
+    }
+  },
+  "props:95": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £691727.0 per month, located in postcode E16 6AB, nearest station is Colliers Wood Station at 0.5 km. (Last updated: 13 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "95"
+    }
+  },
+  "props:96": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £683247.0 per month, located in postcode E17 3AB, nearest station is Brixton Station at 3.9 km. (Last updated: 03 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "96"
+    }
+  },
+  "props:97": {
+    "text": "'2-bed flat in Tower Hamlets' has 2 bedrooms, priced at £609468.0 per month, located in postcode E18 3AB, nearest station is Caledonian Road Station at 0.1 km. (Last updated: 13 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "97"
+    }
+  },
+  "props:98": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £535280.0 per month, located in postcode E19 7AB, nearest station is Brixton Station at 1.6 km. (Last updated: 08 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "98"
+    }
+  },
+  "props:99": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £712894.0 per month, located in postcode E20 7AB, nearest station is Brixton Station at 4.1 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "99"
+    }
+  },
+  "props:100": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £443197.0 per month, located in postcode E1 7AB, nearest station is Gloucester Road Station at 1.4 km. (Last updated: 19 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "100"
+    }
+  },
+  "props:101": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £651209.0 per month, located in postcode E2 3AB, nearest station is Clapham Common Station at 1.0 km. (Last updated: 25 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "101"
+    }
+  },
+  "props:102": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £379844.0 per month, located in postcode E3 5AB, nearest station is Bond Street Station at 0.8 km. (Last updated: 10 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "102"
+    }
+  },
+  "props:103": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £1195322.0 per month, located in postcode E4 8AB, nearest station is Balham Station  / Balham Station Road at 5.4 km. (Last updated: 16 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "103"
+    }
+  },
+  "props:104": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £616941.0 per month, located in postcode E5 3AB, nearest station is Brixton Station at 2.9 km. (Last updated: 12 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "104"
+    }
+  },
+  "props:105": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £405185.0 per month, located in postcode E6 4AB, nearest station is Finsbury Park Station at 0.2 km. (Last updated: 23 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "105"
+    }
+  },
+  "props:106": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £526656.0 per month, located in postcode E7 8AB, nearest station is Highgate Station at 0.5 km. (Last updated: 16 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "106"
+    }
+  },
+  "props:107": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £498805.0 per month, located in postcode E8 4AB, nearest station is Bethnal Green Station at 2.5 km. (Last updated: 20 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "107"
+    }
+  },
+  "props:108": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £567052.0 per month, located in postcode E9 9AB, nearest station is Finsbury Park Station at 1.7 km. (Last updated: 11 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "108"
+    }
+  },
+  "props:109": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £582969.0 per month, located in postcode E10 7AB, nearest station is Bethnal Green Station at 0.8 km. (Last updated: 10 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "109"
+    }
+  },
+  "props:110": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £534653.0 per month, located in postcode E11 1AB, nearest station is Chalk Farm Station at 0.7 km. (Last updated: 29 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "110"
+    }
+  },
+  "props:111": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £495780.0 per month, located in postcode E12 7AB, nearest station is Bethnal Green Station at 1.6 km. (Last updated: 09 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "111"
+    }
+  },
+  "props:112": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £677735.0 per month, located in postcode E13 7AB, nearest station is Archway Station at 1.1 km. (Last updated: 15 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "112"
+    }
+  },
+  "props:113": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £966421.0 per month, located in postcode E14 7AB, nearest station is Balham Station  / Balham Station Road at 1.9 km. (Last updated: 01 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "113"
+    }
+  },
+  "props:114": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £1185671.0 per month, located in postcode E15 3AB, nearest station is Elephant & Castle Station at 0.5 km. (Last updated: 10 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "114"
+    }
+  },
+  "props:115": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £833346.0 per month, located in postcode E16 6AB, nearest station is Caledonian Road Station at 0.1 km. (Last updated: 01 Oct 2025)",
+    "meta": {
+      "source": "props",
+      "id": "115"
+    }
+  },
+  "props:116": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £489063.0 per month, located in postcode E17 2AB, nearest station is Bromley By Bow Station at 1.1 km. (Last updated: 06 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "116"
+    }
+  },
+  "props:117": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £779917.0 per month, located in postcode E18 7AB, nearest station is Colliers Wood Station at 1.6 km. (Last updated: 18 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "117"
+    }
+  },
+  "props:118": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £670431.0 per month, located in postcode E19 3AB, nearest station is Bermondsey Station at 1.3 km. (Last updated: 13 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "118"
+    }
+  },
+  "props:119": {
+    "text": "'3-bed flat in Southwark' has 3 bedrooms, priced at £610617.0 per month, located in postcode E20 5AB, nearest station is Highgate Station at 1.0 km. (Last updated: 24 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "119"
+    }
+  },
+  "props:120": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £388741.0 per month, located in postcode E1 4AB, nearest station is Golders Green Station at 0.9 km. (Last updated: 22 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "120"
+    }
+  },
+  "props:121": {
+    "text": "'3-bed flat in Southwark' has 3 bedrooms, priced at £396310.0 per month, located in postcode E2 2AB, nearest station is Arsenal at 0.6 km. (Last updated: 11 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "121"
+    }
+  },
+  "props:122": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £377423.0 per month, located in postcode E3 2AB, nearest station is Bounds Green Station at 2.0 km. (Last updated: 19 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "122"
+    }
+  },
+  "props:123": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £685828.0 per month, located in postcode E4 3AB, nearest station is Brixton Station at 6.5 km. (Last updated: 01 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "123"
+    }
+  },
+  "props:124": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £978903.0 per month, located in postcode E5 1AB, nearest station is Canary Wharf Station at 2.3 km. (Last updated: 25 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "124"
+    }
+  },
+  "props:125": {
+    "text": "'2-bed flat in Islington' has 2 bedrooms, priced at £800603.0 per month, located in postcode E6 3AB, nearest station is Colliers Wood Station at 5.5 km. (Last updated: 12 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "125"
+    }
+  },
+  "props:126": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £567156.0 per month, located in postcode E7 4AB, nearest station is Finchley Central Station at 0.7 km. (Last updated: 04 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "126"
+    }
+  },
+  "props:127": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £741099.0 per month, located in postcode E8 4AB, nearest station is Clapham South Station at 0.5 km. (Last updated: 22 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "127"
+    }
+  },
+  "props:128": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £609349.0 per month, located in postcode E9 3AB, nearest station is Great Portland St Stn  / Euston Rd at 0.9 km. (Last updated: 23 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "128"
+    }
+  },
+  "props:129": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £441551.0 per month, located in postcode E10 2AB, nearest station is Elephant & Castle Station at 1.9 km. (Last updated: 17 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "129"
+    }
+  },
+  "props:130": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £597982.0 per month, located in postcode E11 4AB, nearest station is Embankment Station at 0.9 km. (Last updated: 21 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "130"
+    }
+  },
+  "props:131": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £430053.0 per month, located in postcode E12 9AB, nearest station is Brixton Station at 4.2 km. (Last updated: 12 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "131"
+    }
+  },
+  "props:132": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £959241.0 per month, located in postcode E13 5AB, nearest station is Green Park Station at 1.7 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "132"
+    }
+  },
+  "props:133": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £750197.0 per month, located in postcode E14 5AB, nearest station is Clapham South Station at 0.7 km. (Last updated: 09 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "133"
+    }
+  },
+  "props:134": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £443964.0 per month, located in postcode E15 6AB, nearest station is Bermondsey Station at 1.1 km. (Last updated: 15 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "134"
+    }
+  },
+  "props:135": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £929669.0 per month, located in postcode E16 3AB, nearest station is Bermondsey Station at 4.7 km. (Last updated: 30 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "135"
+    }
+  },
+  "props:136": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £1130441.0 per month, located in postcode E17 8AB, nearest station is Charing Cross Station at 0.1 km. (Last updated: 07 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "136"
+    }
+  },
+  "props:137": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £497869.0 per month, located in postcode E18 8AB, nearest station is Clapham North Station at 1.6 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "137"
+    }
+  },
+  "props:138": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £554941.0 per month, located in postcode E19 4AB, nearest station is Angel Station at 1.2 km. (Last updated: 08 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "138"
+    }
+  },
+  "props:139": {
+    "text": "'3-bed flat in Islington' has 3 bedrooms, priced at £600423.0 per month, located in postcode E20 9AB, nearest station is Bethnal Green Station at 1.5 km. (Last updated: 17 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "139"
+    }
+  },
+  "props:140": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £511564.0 per month, located in postcode E1 6AB, nearest station is Brixton Station at 1.9 km. (Last updated: 09 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "140"
+    }
+  },
+  "props:141": {
+    "text": "'2-bed flat in Islington' has 2 bedrooms, priced at £630444.0 per month, located in postcode E2 8AB, nearest station is Brixton Station at 4.7 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "141"
+    }
+  },
+  "props:142": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £436190.0 per month, located in postcode E3 6AB, nearest station is Bond Street Station at 0.5 km. (Last updated: 15 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "142"
+    }
+  },
+  "props:143": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £702709.0 per month, located in postcode E4 8AB, nearest station is Bermondsey Station at 1.5 km. (Last updated: 21 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "143"
+    }
+  },
+  "props:144": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £614485.0 per month, located in postcode E5 7AB, nearest station is Colliers Wood Station at 1.0 km. (Last updated: 19 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "144"
+    }
+  },
+  "props:145": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £740592.0 per month, located in postcode E6 6AB, nearest station is Canary Wharf Station at 0.9 km. (Last updated: 25 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "145"
+    }
+  },
+  "props:146": {
+    "text": "'3-bed flat in Greenwich' has 3 bedrooms, priced at £464080.0 per month, located in postcode E7 1AB, nearest station is Belsize Park Station at 1.0 km. (Last updated: 28 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "146"
+    }
+  },
+  "props:147": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £597643.0 per month, located in postcode E8 5AB, nearest station is Brixton Station at 6.4 km. (Last updated: 26 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "147"
+    }
+  },
+  "props:148": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £712620.0 per month, located in postcode E9 4AB, nearest station is Caledonian Road Station at 0.3 km. (Last updated: 09 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "148"
+    }
+  },
+  "props:149": {
+    "text": "'2-bed flat in Lambeth' has 2 bedrooms, priced at £652782.0 per month, located in postcode E10 9AB, nearest station is Finsbury Park Station at 0.4 km. (Last updated: 25 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "149"
+    }
+  },
+  "props:150": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £960316.0 per month, located in postcode E11 5AB, nearest station is Finsbury Park Station at 2.4 km. (Last updated: 04 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "150"
+    }
+  },
+  "props:151": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £455299.0 per month, located in postcode E12 4AB, nearest station is East Finchley Station at 1.3 km. (Last updated: 11 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "151"
+    }
+  },
+  "props:152": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £1070647.0 per month, located in postcode E13 9AB, nearest station is Bermondsey Station at 0.2 km. (Last updated: 27 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "152"
+    }
+  },
+  "props:153": {
+    "text": "'1-bed flat in Islington' has 1 bedrooms, priced at £759792.0 per month, located in postcode E14 7AB, nearest station is Arsenal at 1.7 km. (Last updated: 08 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "153"
+    }
+  },
+  "props:154": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £425703.0 per month, located in postcode E15 6AB, nearest station is Balham Station  / Balham Station Road at 6.5 km. (Last updated: 22 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "154"
+    }
+  },
+  "props:155": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £512564.0 per month, located in postcode E16 8AB, nearest station is Bermondsey Station at 2.1 km. (Last updated: 17 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "155"
+    }
+  },
+  "props:156": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £487350.0 per month, located in postcode E17 1AB, nearest station is Holborn Station at 0.9 km. (Last updated: 29 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "156"
+    }
+  },
+  "props:157": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £463435.0 per month, located in postcode E18 5AB, nearest station is Gloucester Road Station at 0.9 km. (Last updated: 22 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "157"
+    }
+  },
+  "props:158": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £525593.0 per month, located in postcode E19 4AB, nearest station is Brixton Station at 7.2 km. (Last updated: 15 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "158"
+    }
+  },
+  "props:159": {
+    "text": "'3-bed flat in Hackney' has 3 bedrooms, priced at £662344.0 per month, located in postcode E20 1AB, nearest station is Bethnal Green Station at 0.2 km. (Last updated: 29 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "159"
+    }
+  },
+  "props:160": {
+    "text": "'2-bed flat in Islington' has 2 bedrooms, priced at £429843.0 per month, located in postcode E1 6AB, nearest station is Highgate Station at 0.9 km. (Last updated: 21 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "160"
+    }
+  },
+  "props:161": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £504072.0 per month, located in postcode E2 8AB, nearest station is Baker Street Station at 0.8 km. (Last updated: 07 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "161"
+    }
+  },
+  "props:162": {
+    "text": "'3-bed flat in Westminster' has 3 bedrooms, priced at £1145722.0 per month, located in postcode E3 2AB, nearest station is Bethnal Green Station at 1.6 km. (Last updated: 22 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "162"
+    }
+  },
+  "props:163": {
+    "text": "'3-bed flat in Hackney' has 3 bedrooms, priced at £637398.0 per month, located in postcode E4 1AB, nearest station is Bow Road Station at 0.9 km. (Last updated: 01 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "163"
+    }
+  },
+  "props:164": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £443019.0 per month, located in postcode E5 5AB, nearest station is Finchley Road Station at 1.4 km. (Last updated: 22 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "164"
+    }
+  },
+  "props:165": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £676978.0 per month, located in postcode E6 4AB, nearest station is Fulham Broadway Station at 1.8 km. (Last updated: 06 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "165"
+    }
+  },
+  "props:166": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £466509.0 per month, located in postcode E7 8AB, nearest station is Gants Hill Station at 6.3 km. (Last updated: 11 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "166"
+    }
+  },
+  "props:167": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £393506.0 per month, located in postcode E8 4AB, nearest station is Finsbury Park Station at 2.2 km. (Last updated: 30 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "167"
+    }
+  },
+  "props:168": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £838789.0 per month, located in postcode E9 8AB, nearest station is Bond Street Station at 0.5 km. (Last updated: 08 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "168"
+    }
+  },
+  "props:169": {
+    "text": "'2-bed flat in Hackney' has 2 bedrooms, priced at £546408.0 per month, located in postcode E10 4AB, nearest station is Brixton Station at 8.1 km. (Last updated: 24 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "169"
+    }
+  },
+  "props:170": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £795687.0 per month, located in postcode E11 8AB, nearest station is Aldgate East Station at 0.9 km. (Last updated: 01 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "170"
+    }
+  },
+  "props:171": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £662980.0 per month, located in postcode E12 9AB, nearest station is Canary Wharf Station at 1.0 km. (Last updated: 08 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "171"
+    }
+  },
+  "props:172": {
+    "text": "'2-bed flat in Southwark' has 2 bedrooms, priced at £457625.0 per month, located in postcode E13 7AB, nearest station is Hyde Park Corner Station at 1.4 km. (Last updated: 02 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "172"
+    }
+  },
+  "props:173": {
+    "text": "'2-bed flat in Camden' has 2 bedrooms, priced at £638650.0 per month, located in postcode E14 2AB, nearest station is East Finchley Station at 1.5 km. (Last updated: 27 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "173"
+    }
+  },
+  "props:174": {
+    "text": "'3-bed flat in Tower Hamlets' has 3 bedrooms, priced at £640512.0 per month, located in postcode E15 4AB, nearest station is Bounds Green Station at 1.9 km. (Last updated: 10 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "174"
+    }
+  },
+  "props:175": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £541477.0 per month, located in postcode E16 3AB, nearest station is Finsbury Park Station at 4.9 km. (Last updated: 18 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "175"
+    }
+  },
+  "props:176": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £381483.0 per month, located in postcode E17 3AB, nearest station is Bethnal Green Station at 1.3 km. (Last updated: 12 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "176"
+    }
+  },
+  "props:177": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £475949.0 per month, located in postcode E18 2AB, nearest station is Hyde Park Corner Station at 1.8 km. (Last updated: 02 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "177"
+    }
+  },
+  "props:178": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £587911.0 per month, located in postcode E19 7AB, nearest station is Balham Station at 1.2 km. (Last updated: 26 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "178"
+    }
+  },
+  "props:179": {
+    "text": "'1-bed flat in Hackney' has 1 bedrooms, priced at £518961.0 per month, located in postcode E20 4AB, nearest station is Balham Station  / Balham Station Road at 2.9 km. (Last updated: 12 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "179"
+    }
+  },
+  "props:180": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £1005086.0 per month, located in postcode E1 9AB, nearest station is Belsize Park Station at 0.7 km. (Last updated: 09 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "180"
+    }
+  },
+  "props:181": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £444519.0 per month, located in postcode E2 5AB, nearest station is Colliers Wood Station at 2.7 km. (Last updated: 19 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "181"
+    }
+  },
+  "props:182": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £785494.0 per month, located in postcode E3 4AB, nearest station is Brixton Station at 1.7 km. (Last updated: 10 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "182"
+    }
+  },
+  "props:183": {
+    "text": "'3-bed flat in Camden' has 3 bedrooms, priced at £756470.0 per month, located in postcode E4 9AB, nearest station is Gants Hill Station at 5.5 km. (Last updated: 02 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "183"
+    }
+  },
+  "props:184": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £708258.0 per month, located in postcode E5 8AB, nearest station is Gants Hill Station at 5.9 km. (Last updated: 29 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "184"
+    }
+  },
+  "props:185": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £543503.0 per month, located in postcode E6 8AB, nearest station is Canary Wharf Station at 1.0 km. (Last updated: 20 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "185"
+    }
+  },
+  "props:186": {
+    "text": "'2-bed flat in Tower Hamlets' has 2 bedrooms, priced at £432103.0 per month, located in postcode E7 3AB, nearest station is Finsbury Park Station at 1.3 km. (Last updated: 30 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "186"
+    }
+  },
+  "props:187": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £738484.0 per month, located in postcode E8 9AB, nearest station is Bounds Green Station at 1.2 km. (Last updated: 19 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "187"
+    }
+  },
+  "props:188": {
+    "text": "'2-bed flat in Tower Hamlets' has 2 bedrooms, priced at £594564.0 per month, located in postcode E9 4AB, nearest station is Colliers Wood Station at 1.6 km. (Last updated: 09 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "188"
+    }
+  },
+  "props:189": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £390539.0 per month, located in postcode E10 6AB, nearest station is Highgate Station at 1.8 km. (Last updated: 13 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "189"
+    }
+  },
+  "props:190": {
+    "text": "'1-bed flat in Westminster' has 1 bedrooms, priced at £1167812.0 per month, located in postcode E11 9AB, nearest station is Hyde Park Corner Station at 2.1 km. (Last updated: 15 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "190"
+    }
+  },
+  "props:191": {
+    "text": "'1-bed flat in Tower Hamlets' has 1 bedrooms, priced at £673114.0 per month, located in postcode E12 2AB, nearest station is Borough Station at 0.9 km. (Last updated: 16 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "191"
+    }
+  },
+  "props:192": {
+    "text": "'1-bed flat in Camden' has 1 bedrooms, priced at £884922.0 per month, located in postcode E13 1AB, nearest station is Bounds Green Station at 4.6 km. (Last updated: 17 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "192"
+    }
+  },
+  "props:193": {
+    "text": "'1-bed flat in Southwark' has 1 bedrooms, priced at £465762.0 per month, located in postcode E14 8AB, nearest station is Bayswater Station at 1.0 km. (Last updated: 16 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "193"
+    }
+  },
+  "props:194": {
+    "text": "'1-bed flat in Greenwich' has 1 bedrooms, priced at £473633.0 per month, located in postcode E15 8AB, nearest station is Baker Street Station at 0.4 km. (Last updated: 07 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "194"
+    }
+  },
+  "props:195": {
+    "text": "'2-bed flat in Greenwich' has 2 bedrooms, priced at £377574.0 per month, located in postcode E16 1AB, nearest station is Angel Station at 1.9 km. (Last updated: 31 Aug 2025)",
+    "meta": {
+      "source": "props",
+      "id": "195"
+    }
+  },
+  "props:196": {
+    "text": "'2-bed flat in Westminster' has 2 bedrooms, priced at £975056.0 per month, located in postcode E17 9AB, nearest station is Canary Wharf Station at 0.5 km. (Last updated: 18 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "196"
+    }
+  },
+  "props:197": {
+    "text": "'1-bed flat in Lambeth' has 1 bedrooms, priced at £537546.0 per month, located in postcode E18 7AB, nearest station is Canary Wharf Station at 0.7 km. (Last updated: 08 Sep 2025)",
+    "meta": {
+      "source": "props",
+      "id": "197"
+    }
+  },
+  "props:198": {
+    "text": "'3-bed flat in Lambeth' has 3 bedrooms, priced at £525704.0 per month, located in postcode E19 6AB, nearest station is Canary Wharf Station at 0.9 km. (Last updated: 19 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "198"
+    }
+  },
+  "props:199": {
+    "text": "'2-bed flat in Islington' has 2 bedrooms, priced at £735598.0 per month, located in postcode E20 8AB, nearest station is Brixton Station at 3.4 km. (Last updated: 13 Jul 2025)",
+    "meta": {
+      "source": "props",
+      "id": "199"
+    }
+  }
+}

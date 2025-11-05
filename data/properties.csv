@@ -1,0 +1,201 @@
+id,title,price_gbp,bedrooms,lat,lon,postcode,borough,updated_at,source_id,nearest_station_id,nearest_station_name,nearest_station_km
+prop:1000,3-bed flat in Camden,553559,3,51.519106512921816,-0.02619932812903264,E1 3AB,Camden,2025-07-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,0.89
+prop:1001,3-bed flat in Camden,778781,3,51.419030488091195,-0.11551066764377571,E2 5AB,Camden,2025-09-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,3.7
+prop:1002,1-bed flat in Tower Hamlets,559576,1,51.46690144244969,-0.0471098018761838,E3 9AB,Tower Hamlets,2025-08-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.66
+prop:1003,3-bed flat in Hackney,711195,3,51.58559503172512,-0.06710991571483693,E4 9AB,Hackney,2025-09-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,4.03
+prop:1004,3-bed flat in Hackney,589556,3,51.487750598293104,-0.17014532182601916,E5 6AB,Hackney,2025-08-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWT1,Bayswater Station,3.0
+prop:1005,1-bed flat in Islington,503818,1,51.440644042001345,-0.16810857211043573,E6 1AB,Islington,2025-08-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM3,Balham Station,1.08
+prop:1006,2-bed flat in Lambeth,646969,2,51.555626181381044,-0.04108568512815064,E7 6AB,Lambeth,2025-08-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG2,Bethnal Green Station,3.25
+prop:1007,1-bed flat in Lambeth,440935,1,51.596175214623635,-0.16243206480345196,E8 5AB,Lambeth,2025-08-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS1,Bounds Green Station,2.88
+prop:1008,1-bed flat in Westminster,1175882,1,51.57957162192883,-0.04140566294130529,E9 1AB,Westminster,2025-09-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,5.03
+prop:1009,2-bed flat in Islington,500515,2,51.4227729397147,-0.03306047283879732,E10 2AB,Islington,2025-08-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,7.2
+prop:1010,3-bed flat in Tower Hamlets,562654,3,51.4037682749454,-0.1825255758706545,E11 1AB,Tower Hamlets,2025-09-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.62
+prop:1011,1-bed flat in Southwark,449312,1,51.52430208457614,-0.0749089311177919,E12 9AB,Southwark,2025-07-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUADE6,Aldgate East Station,0.98
+prop:1012,2-bed flat in Islington,638841,2,51.52589817439174,-0.0018682835827791011,E13 5AB,Islington,2025-09-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB2,Bromley By Bow Station,0.65
+prop:1013,2-bed flat in Southwark,469730,2,51.48781080288818,-0.1735889644773455,E14 5AB,Southwark,2025-07-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBSC1,Barons Court,2.78
+prop:1014,1-bed flat in Greenwich,418800,1,51.59660263847502,-0.05018154634424707,E15 7AB,Greenwich,2025-07-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS2,Bounds Green Station,5.25
+prop:1015,2-bed flat in Greenwich,318396,2,51.41225328011989,-0.1419815425724208,E16 7AB,Greenwich,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,2.59
+prop:1016,2-bed flat in Tower Hamlets,634463,2,51.50026378045173,-0.10248483561869315,E17 2AB,Tower Hamlets,2025-08-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR1,Borough Station,0.64
+prop:1017,3-bed flat in Greenwich,479798,3,51.53488921910614,-0.191286626976195,E18 2AB,Greenwich,2025-08-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWT1,Bayswater Station,2.51
+prop:1018,3-bed flat in Hackney,530020,3,51.44856294016819,-0.07235407893812715,E19 3AB,Hackney,2025-08-13,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.34
+prop:1019,3-bed flat in Islington,557035,3,51.59638703272161,-0.020253520433529626,E20 9AB,Islington,2025-07-15,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,7.26
+prop:1020,1-bed flat in Westminster,734755,1,51.57872515883511,-0.02931406349691651,E1 5AB,Westminster,2025-09-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,5.74
+prop:1021,3-bed flat in Lambeth,545768,3,51.51279660626883,-0.07335487814467839,E2 8AB,Lambeth,2025-09-25,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUALD1,Aldgate Station,0.19
+prop:1022,1-bed flat in Hackney,724558,1,51.48657443238672,-0.061685047078573724,E3 8AB,Hackney,2025-08-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.29
+prop:1023,2-bed flat in Islington,528293,2,51.57152955161541,-0.1570979043902835,E4 5AB,Islington,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUACY1,Archway Station,1.66
+prop:1024,3-bed flat in Southwark,451595,3,51.47700677157405,-0.1151484190460611,E5 1AB,Southwark,2025-09-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,1.6
+prop:1025,3-bed flat in Southwark,514524,3,51.45500646041076,-0.11977020617772807,E6 7AB,Southwark,2025-07-31,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,0.91
+prop:1026,3-bed flat in Islington,840682,3,51.56555552184922,-0.07245131911890934,E7 3AB,Islington,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,2.43
+prop:1027,1-bed flat in Lambeth,544666,1,51.57501435473426,-0.03701864499510771,E8 8AB,Lambeth,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,5.09
+prop:1028,1-bed flat in Southwark,518953,1,51.4717211607136,-0.1734087454304012,E9 5AB,Southwark,2025-09-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPC1,Clapham Common Station,2.66
+prop:1029,1-bed flat in Islington,552764,1,51.472579547857215,-0.12815217917614735,E10 6AB,Islington,2025-09-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPN1,Clapham North Station,0.83
+prop:1030,3-bed flat in Islington,738798,3,51.490961625337505,-0.029499064682420528,E11 4AB,Islington,2025-09-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.49
+prop:1031,3-bed flat in Tower Hamlets,645436,3,51.49162297955374,-0.13029001123105433,E12 6AB,Tower Hamlets,2025-08-02,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCHXB,Charing Cross Station,1.75
+prop:1032,3-bed flat in Tower Hamlets,566237,3,51.49536781580218,-0.06913427514949924,E13 8AB,Tower Hamlets,2025-08-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,0.49
+prop:1033,3-bed flat in Lambeth,524236,3,51.460019748112096,-0.1933509071480905,E14 4AB,Lambeth,2025-09-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPS1,Clapham South Station,3.26
+prop:1034,1-bed flat in Camden,791861,1,51.56068451024457,-0.025357541404451567,E15 6AB,Camden,2025-10-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,3.73
+prop:1035,3-bed flat in Islington,667911,3,51.586818702017425,-0.06845586294539144,E16 8AB,Islington,2025-07-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,4.07
+prop:1036,2-bed flat in Greenwich,378089,2,51.43153759548663,-0.06031130173415786,E17 4AB,Greenwich,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,5.13
+prop:1037,1-bed flat in Camden,722786,1,51.58884955928889,-0.05581340174649185,E18 8AB,Camden,2025-09-02,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,4.83
+prop:1038,2-bed flat in Southwark,381287,2,51.592794153681965,-0.1936618327311348,E19 1AB,Southwark,2025-07-15,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBTX1,Brent Cross Station,2.22
+prop:1039,1-bed flat in Islington,561145,1,51.40412545343986,-0.027195862649489505,E20 3AB,Islington,2025-09-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,8.91
+prop:1040,3-bed flat in Tower Hamlets,720166,3,51.569436672005665,-0.09566400131497027,E1 1AB,Tower Hamlets,2025-07-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,1.41
+prop:1041,1-bed flat in Greenwich,495153,1,51.45235613647407,-0.07336956580742027,E2 2AB,Greenwich,2025-07-25,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.1
+prop:1042,3-bed flat in Greenwich,497337,3,51.4909965447901,-0.18534643620845997,E3 9AB,Greenwich,2025-09-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBSC1,Barons Court,1.95
+prop:1043,1-bed flat in Greenwich,438419,1,51.51877590362442,-0.16391604546678007,E4 5AB,Greenwich,2025-09-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBST4,Baker Street Station,0.6
+prop:1044,2-bed flat in Islington,630505,2,51.439726892592425,-0.13076629250471578,E5 3AB,Islington,2025-07-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,1.54
+prop:1045,1-bed flat in Hackney,523403,1,51.530249883379966,-0.1020885993282094,E6 1AB,Hackney,2025-09-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL1,Angel Station,0.34
+prop:1046,2-bed flat in Westminster,1139676,2,51.53105631139649,-0.06545530347198056,E7 8AB,Westminster,2025-09-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG2,Bethnal Green Station,0.78
+prop:1047,1-bed flat in Hackney,684497,1,51.49870939079317,-0.04438218482872716,E8 5AB,Hackney,2025-08-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.33
+prop:1048,1-bed flat in Camden,768296,1,51.56177072524154,-0.12806286973334885,E9 6AB,Camden,2025-09-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUACY3,Archway Station,0.59
+prop:1049,3-bed flat in Lambeth,606350,3,51.46754932868781,-0.1711082863130386,E10 2AB,Lambeth,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPS1,Clapham South Station,2.3
+prop:1050,2-bed flat in Greenwich,379587,2,51.44330976746836,-0.04946672097591315,E11 1AB,Greenwich,2025-08-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,5.02
+prop:1051,2-bed flat in Islington,585781,2,51.52561493424089,-0.09236779383011802,E12 7AB,Islington,2025-07-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBN1,Barbican Station,0.69
+prop:1052,2-bed flat in Greenwich,457014,2,51.533319016271044,-0.007815629269407709,E13 1AB,Greenwich,2025-08-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB2,Bromley By Bow Station,0.98
+prop:1053,2-bed flat in Southwark,481951,2,51.52340493787851,-0.06245611486628863,E14 9AB,Southwark,2025-09-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG3,Bethnal Green Station,0.64
+prop:1054,3-bed flat in Islington,561593,3,51.53845444159033,-0.10481755867954104,E15 1AB,Islington,2025-08-03,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL2,Angel Station,0.64
+prop:1055,2-bed flat in Westminster,915582,2,51.40761996823053,-0.16166880101298553,E16 1AB,Westminster,2025-09-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.63
+prop:1056,3-bed flat in Camden,614066,3,51.52951735569494,-0.013938335826263443,E17 9AB,Camden,2025-07-31,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB1,Bromley By Bow Station,0.56
+prop:1057,1-bed flat in Lambeth,644631,1,51.478048538587004,-0.04069373219236869,E18 4AB,Lambeth,2025-08-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.74
+prop:1058,2-bed flat in Tower Hamlets,554447,2,51.50473953609511,-0.008595079226533964,E19 9AB,Tower Hamlets,2025-08-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB1,Bromley By Bow Station,2.23
+prop:1059,2-bed flat in Hackney,643759,2,51.58405895066427,-0.09940999903683839,E20 4AB,Hackney,2025-07-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,2.89
+prop:1060,3-bed flat in Southwark,385359,3,51.58136367588476,-0.1723564957057874,E1 5AB,Southwark,2025-09-21,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBTX2,Brent Cross Station,2.87
+prop:1061,2-bed flat in Hackney,595333,2,51.5236363609667,-0.15116381851387264,E2 8AB,Hackney,2025-07-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBST2,Baker Street Station,0.39
+prop:1062,2-bed flat in Lambeth,536078,2,51.42273529389392,-0.06850552008808389,E3 7AB,Lambeth,2025-09-02,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,5.48
+prop:1063,3-bed flat in Islington,662071,3,51.44801207234751,-0.14016355665040015,E4 7AB,Islington,2025-07-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPS1,Clapham South Station,0.75
+prop:1064,2-bed flat in Lambeth,399172,2,51.583200928768065,-0.0899467321192145,E5 3AB,Lambeth,2025-07-03,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,2.96
+prop:1065,2-bed flat in Southwark,524639,2,51.48545176996052,-0.09781674165912582,E6 1AB,Southwark,2025-08-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,1.69
+prop:1066,3-bed flat in Southwark,624856,3,51.509212262241476,-0.04532462985647767,E7 2AB,Southwark,2025-07-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.77
+prop:1067,3-bed flat in Hackney,518261,3,51.511481057719415,-0.06242699646571026,E8 4AB,Hackney,2025-09-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUADE2,Aldgate East Station,0.69
+prop:1068,1-bed flat in Tower Hamlets,647061,1,51.51885625932145,-0.05152390000598381,E9 7AB,Tower Hamlets,2025-09-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG3,Bethnal Green Station,0.96
+prop:1069,3-bed flat in Camden,748042,3,51.45883662692046,-0.05242237829186694,E10 6AB,Camden,2025-07-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,4.35
+prop:1070,2-bed flat in Camden,982332,2,51.486401371326586,-0.19927638123554114,E11 4AB,Camden,2025-08-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBSC1,Barons Court,1.08
+prop:1071,2-bed flat in Hackney,430225,2,51.478240645330075,-0.022512854885278072,E12 2AB,Hackney,2025-08-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.61
+prop:1072,2-bed flat in Islington,469796,2,51.437129259524454,-0.1709615919491369,E13 1AB,Islington,2025-09-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM2,Balham Station  / Balham Station Road,1.42
+prop:1073,2-bed flat in Hackney,719395,2,51.53632712198747,-0.19869098043731515,E14 1AB,Hackney,2025-09-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWT1,Bayswater Station,2.77
+prop:1074,2-bed flat in Camden,613013,2,51.45378018160912,-0.15229387667449615,E15 9AB,Camden,2025-09-02,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPS1,Clapham South Station,0.34
+prop:1075,1-bed flat in Lambeth,441978,1,51.56148805382866,-0.017338851443717468,E16 9AB,Lambeth,2025-07-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,3.86
+prop:1076,3-bed flat in Westminster,1005079,3,51.51481164257584,-0.1380816161934315,E17 9AB,Westminster,2025-08-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBND7,Bond Street Station,0.64
+prop:1077,3-bed flat in Camden,479012,3,51.406755059593394,-0.1331773133938723,E18 6AB,Camden,2025-08-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,3.36
+prop:1078,3-bed flat in Camden,650317,3,51.545108291446255,-0.13920092954907262,E19 4AB,Camden,2025-09-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCFM1,Chalk Farm Station,1.0
+prop:1079,1-bed flat in Southwark,441791,1,51.45296178514778,-0.18599361938896888,E20 2AB,Southwark,2025-07-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM3,Balham Station,2.5
+prop:1080,3-bed flat in Lambeth,532474,3,51.57926284069602,-0.009064021655172672,E1 1AB,Lambeth,2025-09-15,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,5.9
+prop:1081,2-bed flat in Southwark,505244,2,51.44276928028744,-0.15245519685034972,E2 9AB,Southwark,2025-07-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,0.05
+prop:1082,3-bed flat in Lambeth,598717,3,51.41553529884036,-0.06917437688480241,E3 9AB,Lambeth,2025-09-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,6.13
+prop:1083,2-bed flat in Hackney,595020,2,51.536434000746354,-0.1286230099051373,E4 6AB,Hackney,2025-08-21,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCAR1,Caledonian Road Station,1.53
+prop:1084,2-bed flat in Greenwich,462537,2,51.573479887676676,-0.03907777084786071,E5 1AB,Greenwich,2025-07-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,4.9
+prop:1085,1-bed flat in Southwark,412707,1,51.48788890127068,-0.08332268204925071,E6 2AB,Southwark,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,1.51
+prop:1086,2-bed flat in Islington,623936,2,51.53468951640933,-0.11925232863512757,E7 2AB,Islington,2025-08-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL2,Angel Station,0.94
+prop:1087,3-bed flat in Camden,547928,3,51.48163143099857,-0.1233568094088954,E8 2AB,Camden,2025-07-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPN1,Clapham North Station,1.88
+prop:1088,2-bed flat in Camden,756128,2,51.591452895385515,-0.11139688420945056,E9 7AB,Camden,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS2,Bounds Green Station,1.94
+prop:1089,1-bed flat in Tower Hamlets,512378,1,51.42241287296885,-0.19172580027374608,E10 5AB,Tower Hamlets,2025-09-15,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.06
+prop:1090,2-bed flat in Lambeth,576340,2,51.58051656002287,-0.08491001155044242,E11 2AB,Lambeth,2025-07-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,2.85
+prop:1091,3-bed flat in Camden,849952,3,51.40211523241783,-0.10956811923034648,E12 8AB,Camden,2025-09-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,5.07
+prop:1092,3-bed flat in Islington,595058,3,51.50757964358466,-0.0523834398661599,E13 2AB,Islington,2025-08-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.31
+prop:1093,1-bed flat in Hackney,717041,1,51.56763610865309,-0.03379784228254759,E14 2AB,Hackney,2025-09-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,4.55
+prop:1094,2-bed flat in Westminster,988277,2,51.46075163992317,-0.11972616122892216,E15 9AB,Westminster,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,0.39
+prop:1095,2-bed flat in Camden,642397,2,51.414224955787,-0.1836097867101959,E16 1AB,Camden,2025-09-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,0.57
+prop:1096,1-bed flat in Camden,553635,1,51.54247489182877,-0.12844087006011054,E17 3AB,Camden,2025-08-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCAR1,Caledonian Road Station,0.98
+prop:1097,1-bed flat in Tower Hamlets,505781,1,51.428897268031115,-0.10888730997777976,E18 2AB,Tower Hamlets,2025-09-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,3.4
+prop:1098,2-bed flat in Lambeth,526569,2,51.54868727421843,-0.1191466198160556,E19 4AB,Lambeth,2025-10-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCAR1,Caledonian Road Station,0.07
+prop:1099,1-bed flat in Camden,613757,1,51.48457379433826,-0.09812750818367799,E20 3AB,Camden,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,1.79
+prop:1100,1-bed flat in Islington,634163,1,51.53026715381126,-0.14164581535113852,E1 3AB,Islington,2025-09-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBST2,Baker Street Station,1.35
+prop:1101,1-bed flat in Lambeth,521127,1,51.41957074965403,-0.04804446287507677,E2 1AB,Lambeth,2025-07-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,6.67
+prop:1102,3-bed flat in Tower Hamlets,618083,3,51.50144238629032,-0.019529055636584747,E3 9AB,Tower Hamlets,2025-09-21,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB1,Bromley By Bow Station,2.65
+prop:1103,1-bed flat in Tower Hamlets,503198,1,51.46807926887977,-0.19932807692406865,E4 6AB,Tower Hamlets,2025-09-12,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBSC1,Barons Court,2.67
+prop:1104,2-bed flat in Greenwich,401242,2,51.405828303596905,-0.0444813123132039,E5 3AB,Greenwich,2025-09-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,7.99
+prop:1105,1-bed flat in Greenwich,417075,1,51.524235612931484,-0.0255288941293898,E6 6AB,Greenwich,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,0.32
+prop:1106,2-bed flat in Tower Hamlets,602193,2,51.50009747393563,-0.1389507825107083,E7 2AB,Tower Hamlets,2025-09-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCHXB,Charing Cross Station,1.08
+prop:1107,2-bed flat in Southwark,627407,2,51.466896872101415,-0.06774191219582276,E8 7AB,Southwark,2025-07-10,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.3
+prop:1108,2-bed flat in Islington,853205,2,51.41363516808193,-0.10347819205471707,E9 1AB,Islington,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,4.72
+prop:1109,2-bed flat in Camden,745455,2,51.529551567437395,-0.14990486906132794,E10 9AB,Camden,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBST2,Baker Street Station,0.93
+prop:1110,1-bed flat in Lambeth,479445,1,51.587666621576076,-0.12051128399186249,E11 8AB,Lambeth,2025-07-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS2,Bounds Green Station,2.16
+prop:1111,3-bed flat in Camden,815785,3,51.50609191543422,-0.08693835326732108,E12 2AB,Camden,2025-07-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCST,Cannon Street Station,0.62
+prop:1112,1-bed flat in Islington,657474,1,51.565048998579165,-0.009692351033420032,E13 7AB,Islington,2025-09-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,4.35
+prop:1113,3-bed flat in Hackney,710523,3,51.44032454456534,-0.14148723976930802,E14 9AB,Hackney,2025-10-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,0.81
+prop:1114,3-bed flat in Lambeth,606147,3,51.448254626643255,-0.06431406414402366,E15 1AB,Lambeth,2025-07-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.86
+prop:1115,1-bed flat in Southwark,443567,1,51.59886582563101,-0.12948851578676407,E16 6AB,Southwark,2025-07-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS1,Bounds Green Station,0.96
+prop:1116,2-bed flat in Greenwich,377405,2,51.47279652259444,-0.04351749584448006,E17 1AB,Greenwich,2025-09-02,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.14
+prop:1117,3-bed flat in Westminster,732252,3,51.49080544782006,-0.07613817459038755,E18 7AB,Westminster,2025-07-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.19
+prop:1118,1-bed flat in Greenwich,455974,1,51.590829579569196,-0.11001456302802984,E19 8AB,Greenwich,2025-08-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS2,Bounds Green Station,2.04
+prop:1119,3-bed flat in Camden,767798,3,51.41564522528686,-0.19391334864801033,E20 5AB,Camden,2025-09-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.12
+prop:1120,2-bed flat in Tower Hamlets,557506,2,51.526029671785345,-0.16577711819852176,E1 7AB,Tower Hamlets,2025-09-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBST3,Baker Street Station,0.67
+prop:1121,2-bed flat in Hackney,692384,2,51.56804539315495,-0.008429679398583856,E2 8AB,Hackney,2025-07-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,4.69
+prop:1122,2-bed flat in Lambeth,537429,2,51.44936689133155,-0.15869785931147395,E3 3AB,Lambeth,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM3,Balham Station,0.75
+prop:1123,3-bed flat in Hackney,582219,3,51.41204451650112,-0.026687775120982693,E4 2AB,Hackney,2025-09-03,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,8.31
+prop:1124,3-bed flat in Hackney,495387,3,51.49514459897442,-0.027638623102597903,E5 9AB,Hackney,2025-09-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.51
+prop:1125,2-bed flat in Tower Hamlets,617035,2,51.46941750624316,-0.17417523278510808,E6 7AB,Tower Hamlets,2025-07-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPS1,Clapham South Station,2.6
+prop:1126,2-bed flat in Camden,605378,2,51.549276233032856,-0.14886064703500773,E7 8AB,Camden,2025-08-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCFM1,Chalk Farm Station,0.67
+prop:1127,2-bed flat in Hackney,711798,2,51.545275539569765,-0.08243236065376192,E8 9AB,Hackney,2025-08-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL2,Angel Station,2.14
+prop:1128,3-bed flat in Greenwich,419476,3,51.568423941429494,-0.12940002941679168,E9 3AB,Greenwich,2025-07-13,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUACY1,Archway Station,0.49
+prop:1129,3-bed flat in Greenwich,360014,3,51.54735861314766,-0.1777423495077888,E10 4AB,Greenwich,2025-08-31,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBZP1,Belsize Park Station,0.98
+prop:1130,1-bed flat in Westminster,866866,1,51.47458229519773,-0.10874778257330725,E11 1AB,Westminster,2025-08-13,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,1.39
+prop:1131,1-bed flat in Southwark,449851,1,51.5014726647368,-0.15180425958326055,E12 8AB,Southwark,2025-07-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBND4,Bond Street Station,1.37
+prop:1132,1-bed flat in Hackney,556487,1,51.500610149349555,-0.08715802897061985,E13 7AB,Hackney,2025-09-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,0.35
+prop:1133,1-bed flat in Southwark,432755,1,51.49983139464514,-0.022805991667153663,E14 6AB,Southwark,2025-07-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.83
+prop:1134,2-bed flat in Tower Hamlets,602082,2,51.41123924957978,-0.16427405751161622,E15 3AB,Tower Hamlets,2025-09-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.23
+prop:1135,3-bed flat in Camden,981959,3,51.44531493438408,-0.05705134298040143,E16 6AB,Camden,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,4.45
+prop:1136,3-bed flat in Camden,764286,3,51.56550083129665,-0.096224463327186,E17 7AB,Camden,2025-07-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,1.03
+prop:1137,1-bed flat in Westminster,604122,1,51.435158522477245,-0.1818027460136438,E18 3AB,Westminster,2025-09-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,1.9
+prop:1138,1-bed flat in Tower Hamlets,530478,1,51.46521650408043,-0.04390779772118189,E19 2AB,Tower Hamlets,2025-07-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.91
+prop:1139,2-bed flat in Greenwich,374889,2,51.52501238277308,-0.04557905098837592,E20 4AB,Greenwich,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG1,Bethnal Green Station,0.72
+prop:1140,1-bed flat in Westminster,870365,1,51.538529522946895,-0.014166608278099513,E1 1AB,Westminster,2025-09-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,1.47
+prop:1141,3-bed flat in Hackney,700369,3,51.50950105391381,-0.19544867504054206,E2 7AB,Hackney,2025-09-25,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWT1,Bayswater Station,0.63
+prop:1142,3-bed flat in Greenwich,524348,3,51.46809526246013,-0.10656275839598238,E3 3AB,Greenwich,2025-08-08,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,0.84
+prop:1143,2-bed flat in Tower Hamlets,558544,2,51.428966203785,-0.15730705989776372,E4 6AB,Tower Hamlets,2025-09-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM1,Balham Station,1.61
+prop:1144,1-bed flat in Greenwich,460791,1,51.47502720295563,-0.132292303509313,E5 1AB,Greenwich,2025-09-15,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCPN1,Clapham North Station,1.11
+prop:1145,2-bed flat in Hackney,599565,2,51.456598047618044,-0.12185042713927854,E6 6AB,Hackney,2025-09-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,0.83
+prop:1146,3-bed flat in Islington,623810,3,51.4924822283927,-0.04709890393790153,E7 4AB,Islington,2025-08-30,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.31
+prop:1147,3-bed flat in Camden,731353,3,51.47057478450887,-0.07306908556240882,E8 9AB,Camden,2025-07-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.03
+prop:1148,1-bed flat in Greenwich,374123,1,51.41266123569736,-0.032960800210310004,E9 2AB,Greenwich,2025-07-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,7.95
+prop:1149,3-bed flat in Westminster,958870,3,51.43543679577865,-0.08660055444553097,E10 7AB,Westminster,2025-09-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,3.61
+prop:1150,2-bed flat in Southwark,520347,2,51.538509569917615,-0.04853440143194493,E11 5AB,Southwark,2025-08-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG2,Bethnal Green Station,1.28
+prop:1151,3-bed flat in Camden,704372,3,51.52499365393285,-0.18344376946633803,E12 9AB,Camden,2025-10-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWT1,Bayswater Station,1.43
+prop:1152,3-bed flat in Greenwich,437773,3,51.44570159283963,-0.10558713404336327,E13 7AB,Greenwich,2025-09-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,1.99
+prop:1153,1-bed flat in Lambeth,538849,1,51.5547312877658,-0.05158799141463222,E14 5AB,Lambeth,2025-09-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLG2,Bethnal Green Station,3.01
+prop:1154,3-bed flat in Hackney,769315,3,51.49220662102983,-0.02174478941515884,E15 2AB,Hackney,2025-07-16,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.97
+prop:1155,2-bed flat in Islington,600291,2,51.54102557014922,-0.09485310147727306,E16 6AB,Islington,2025-09-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL2,Angel Station,1.2
+prop:1156,1-bed flat in Islington,719140,1,51.51953922000756,-0.0013473467790714733,E17 5AB,Islington,2025-08-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBBB2,Bromley By Bow Station,0.89
+prop:1157,3-bed flat in Islington,857819,3,51.57128390361644,-0.11624506936862683,E18 2AB,Islington,2025-07-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUACY1,Archway Station,1.43
+prop:1158,2-bed flat in Tower Hamlets,575667,2,51.484183958294345,-0.07997533767107412,E19 9AB,Tower Hamlets,2025-08-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,1.92
+prop:1159,2-bed flat in Greenwich,527636,2,51.512953324396214,-0.024152920558514174,E20 1AB,Greenwich,2025-07-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,1.58
+prop:1160,3-bed flat in Greenwich,317336,3,51.58635840296446,-0.17764151653456095,E1 6AB,Greenwich,2025-07-12,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBTX1,Brent Cross Station,2.68
+prop:1161,3-bed flat in Islington,835236,3,51.498168789538084,-0.022801536425095748,E2 1AB,Islington,2025-08-31,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.83
+prop:1162,3-bed flat in Camden,522661,3,51.40056169872105,-0.14907973765508997,E3 5AB,Camden,2025-08-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,2.8
+prop:1163,3-bed flat in Greenwich,387938,3,51.40569707585263,-0.17638733079415111,E4 2AB,Greenwich,2025-09-19,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD1,Colliers Wood Station,1.38
+prop:1164,3-bed flat in Greenwich,529492,3,51.47137927777055,-0.0663014629905597,E5 1AB,Greenwich,2025-08-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,2.98
+prop:1165,3-bed flat in Lambeth,450879,3,51.472185023600005,-0.028700665172811474,E6 4AB,Lambeth,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.77
+prop:1166,2-bed flat in Lambeth,386703,2,51.4292286489972,-0.19512371770045933,E7 7AB,Lambeth,2025-07-21,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,1.7
+prop:1167,3-bed flat in Westminster,1009019,3,51.590302824175446,-0.10982047006792746,E8 9AB,Westminster,2025-07-18,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS2,Bounds Green Station,2.1
+prop:1168,3-bed flat in Southwark,524070,3,51.45093240075428,-0.09834025461532646,E9 2AB,Southwark,2025-09-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,1.74
+prop:1169,1-bed flat in Westminster,970981,1,51.47700201535692,-0.19536136747829796,E10 7AB,Westminster,2025-09-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBSC1,Barons Court,1.95
+prop:1170,3-bed flat in Hackney,714570,3,51.5549822881794,-0.18953420961185907,E11 8AB,Hackney,2025-08-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBZP1,Belsize Park Station,1.81
+prop:1171,3-bed flat in Lambeth,524614,3,51.55955029705913,-0.16985013347740363,E12 9AB,Lambeth,2025-09-11,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBZP1,Belsize Park Station,1.08
+prop:1172,1-bed flat in Tower Hamlets,525545,1,51.55813859695708,-0.023680414354179835,E13 4AB,Tower Hamlets,2025-08-13,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,3.45
+prop:1173,3-bed flat in Tower Hamlets,497814,3,51.593431561446735,-0.16731726532692637,E14 4AB,Tower Hamlets,2025-09-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS1,Bounds Green Station,3.31
+prop:1174,3-bed flat in Lambeth,648194,3,51.44629489884499,-0.044467189499766996,E15 4AB,Lambeth,2025-09-01,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,5.21
+prop:1175,1-bed flat in Southwark,408644,1,51.590482997168436,-0.12953255830923494,E16 3AB,Southwark,2025-08-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBDS1,Bounds Green Station,1.86
+prop:1176,2-bed flat in Southwark,545490,2,51.58146751403749,-0.10463582931204558,E17 6AB,Southwark,2025-08-28,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,2.57
+prop:1177,1-bed flat in Camden,640545,1,51.43967884076578,-0.16860981506952724,E18 6AB,Camden,2025-07-22,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM2,Balham Station  / Balham Station Road,1.15
+prop:1178,2-bed flat in Islington,610966,2,51.43270279454337,-0.14315795322066283,E19 8AB,Islington,2025-07-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,1.33
+prop:1179,3-bed flat in Tower Hamlets,688716,3,51.41355695010748,-0.10783912772820292,E20 3AB,Tower Hamlets,2025-09-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,4.51
+prop:1180,1-bed flat in Lambeth,515245,1,51.56366492085371,-0.08609980953738677,E1 5AB,Lambeth,2025-08-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUASL1,Arsenal,1.47
+prop:1181,1-bed flat in Greenwich,480311,1,51.4148429779221,-0.016165741404859907,E2 7AB,Greenwich,2025-09-17,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,8.67
+prop:1182,2-bed flat in Lambeth,514315,2,51.40580220839904,-0.11957616408755288,E3 4AB,Lambeth,2025-08-29,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCSD2,Colliers Wood Station,4.28
+prop:1183,2-bed flat in Westminster,1184704,2,51.5749578859663,-0.12016377755538028,E4 8AB,Westminster,2025-07-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUACY1,Archway Station,1.45
+prop:1184,2-bed flat in Lambeth,526453,2,51.43403022040986,-0.06723090870477866,E5 4AB,Lambeth,2025-09-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,4.59
+prop:1185,1-bed flat in Westminster,815020,1,51.49692159506367,-0.13374977482424766,E6 2AB,Westminster,2025-08-07,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUCHXB,Charing Cross Station,1.21
+prop:1186,2-bed flat in Camden,668305,2,51.41679027910706,-0.09607936443800656,E7 2AB,Camden,2025-08-05,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,4.88
+prop:1187,3-bed flat in Tower Hamlets,687711,3,51.477471969383956,-0.08616664365373049,E8 8AB,Tower Hamlets,2025-07-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,2.57
+prop:1188,3-bed flat in Hackney,632389,3,51.528896944144925,-0.11997788348117228,E9 2AB,Hackney,2025-08-26,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUAGL1,Angel Station,1.0
+prop:1189,2-bed flat in Greenwich,469421,2,51.48741439720504,-0.11483673495315119,E10 6AB,Greenwich,2025-08-23,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBOR2,Borough Station,2.12
+prop:1190,2-bed flat in Islington,586726,2,51.45825426750303,-0.11360791773938493,E11 6AB,Islington,2025-08-24,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,0.5
+prop:1191,1-bed flat in Westminster,821464,1,51.444426374032055,-0.06369450358969117,E12 2AB,Westminster,2025-09-12,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,4.09
+prop:1192,3-bed flat in Southwark,523586,3,51.58610195224406,-0.17931314666525056,E13 3AB,Southwark,2025-07-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBTX1,Brent Cross Station,2.56
+prop:1193,3-bed flat in Tower Hamlets,589834,3,51.470977163920274,-0.053058924831933,E14 6AB,Tower Hamlets,2025-07-14,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.11
+prop:1194,1-bed flat in Tower Hamlets,614526,1,51.471050336728865,-0.060900249249965205,E15 6AB,Tower Hamlets,2025-08-09,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBMY1,Bermondsey Station,3.02
+prop:1195,2-bed flat in Lambeth,471213,2,51.4032074584351,-0.012786762809754493,E16 9AB,Lambeth,2025-07-04,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBXN1,Brixton Station,9.69
+prop:1196,2-bed flat in Lambeth,446461,2,51.56672083432004,-0.1970033715941878,E17 9AB,Lambeth,2025-07-06,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBTX2,Brent Cross Station,1.58
+prop:1197,1-bed flat in Westminster,984135,1,51.58687184718163,-0.01728558565836441,E18 7AB,Westminster,2025-07-20,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBWR1,Bow Road Station,6.67
+prop:1198,1-bed flat in Lambeth,523698,1,51.44111571653883,-0.16643962499915024,E19 1AB,Lambeth,2025-08-31,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM3,Balham Station,0.96
+prop:1199,2-bed flat in Camden,659392,2,51.43153881231011,-0.11042792754103636,E20 7AB,Camden,2025-07-27,synthetic:2025-10-01 (seed:landregistry),tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,3.18

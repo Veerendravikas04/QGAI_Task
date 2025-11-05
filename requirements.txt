@@ -1,0 +1,10 @@
+pandas
+requests
+pydantic
+python-dateutil
+numpy
+rank_bm25
+langchain
+openai
+python-dotenv
+langchain_community

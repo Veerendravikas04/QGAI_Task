@@ -1,0 +1,101 @@
+id,name,lat,lon,source_id,date_fetched
+tfl:0400ZZLUAMS0,Amersham Underground Station,51.674206,-0.607362,tfl:openapi,2025-10-01
+tfl:0400ZZLUCAL0,Chalfont & Latimer Underground Station,51.667915,-0.560616,tfl:openapi,2025-10-01
+tfl:0400ZZLUCAL1,Chalfont & Latimer Underground Station,51.668122,-0.560624,tfl:openapi,2025-10-01
+tfl:0400ZZLUCSM0,Chesham Underground Station,51.705227,-0.611113,tfl:openapi,2025-10-01
+tfl:2100ZZLUCXY0,Croxley Underground Station,51.647069,-0.441746,tfl:openapi,2025-10-01
+tfl:2100ZZLUCYD0,Chorleywood Underground Station,51.654292,-0.518319,tfl:openapi,2025-10-01
+tfl:2100ZZLUCYD1,Chorleywood Underground Station,51.654141,-0.518511,tfl:openapi,2025-10-01
+tfl:2100ZZLUMPK0,Moor Park Underground Station,51.629693,-0.432704,tfl:openapi,2025-10-01
+tfl:2100ZZLUMPK1,Moor Park Underground Station,51.629782,-0.431964,tfl:openapi,2025-10-01
+tfl:2100ZZLURKW0,Rickmansworth Underground Station,51.640385,-0.473654,tfl:openapi,2025-10-01
+tfl:2100ZZLUWAF0,Watford Underground Station,51.657531,-0.417157,tfl:openapi,2025-10-01
+tfl:4900ZZLUACT1,Acton Town Station,51.50301,-0.28042,tfl:openapi,2025-10-01
+tfl:4900ZZLUACT2,Acton Town Station,51.50324,-0.27991,tfl:openapi,2025-10-01
+tfl:4900ZZLUACY1,Archway Station,51.56568,-0.13493,tfl:openapi,2025-10-01
+tfl:4900ZZLUACY2,Archway Station,51.56524,-0.13476,tfl:openapi,2025-10-01
+tfl:4900ZZLUACY3,Archway Station,51.56491,-0.13502,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE1,Aldgate East Station,51.5153,-0.07208,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE2,Aldgate East Station,51.51472,-0.07088,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE3,Aldgate East Station,51.51513,-0.07172,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE4,Aldgate East Station,51.51511,-0.07182,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE5,Aldgate East Station,51.5158,-0.06997,tfl:openapi,2025-10-01
+tfl:4900ZZLUADE6,Aldgate East Station,51.51602,-0.07002,tfl:openapi,2025-10-01
+tfl:4900ZZLUAGL1,Angel Station,51.53184,-0.10635,tfl:openapi,2025-10-01
+tfl:4900ZZLUAGL2,Angel Station,51.53279,-0.10599,tfl:openapi,2025-10-01
+tfl:4900ZZLUALD1,Aldgate Station,51.51405,-0.07528,tfl:openapi,2025-10-01
+tfl:4900ZZLUALP1,Alperton Station,51.54063,-0.29913,tfl:openapi,2025-10-01
+tfl:4900ZZLUASG1,Arnos Grove Station,51.61606,-0.1334,tfl:openapi,2025-10-01
+tfl:4900ZZLUASL1,Arsenal,51.5584,-0.10568,tfl:openapi,2025-10-01
+tfl:4900ZZLUBBB1,Bromley By Bow Station,51.52473,-0.01144,tfl:openapi,2025-10-01
+tfl:4900ZZLUBBB2,Bromley By Bow Station,51.52478,-0.01107,tfl:openapi,2025-10-01
+tfl:4900ZZLUBBN1,Barbican Station,51.52031,-0.09753,tfl:openapi,2025-10-01
+tfl:4900ZZLUBDS1,Bounds Green Station,51.60693,-0.12456,tfl:openapi,2025-10-01
+tfl:4900ZZLUBDS2,Bounds Green Station,51.60693,-0.1243,tfl:openapi,2025-10-01
+tfl:4900ZZLUBEC1,Becontree Station,51.5404,0.12751,tfl:openapi,2025-10-01
+tfl:4900ZZLUBKE1,Barkingside Station,51.58582,0.08836,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLG1,Bethnal Green Station,51.52732,-0.05527,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLG2,Bethnal Green Station,51.52781,-0.05545,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLG3,Bethnal Green Station,51.52717,-0.05544,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLG4,Bethnal Green Station,51.52739,-0.0556,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLM1,Balham Station,51.44323,-0.15294,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLM2,Balham Station  / Balham Station Road,51.44328,-0.15307,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLM3,Balham Station,51.44351,-0.15319,tfl:openapi,2025-10-01
+tfl:4900ZZLUBLM4,Balham Station  / Balham Station Road,51.44324,-0.15222,tfl:openapi,2025-10-01
+tfl:4900ZZLUBMY1,Bermondsey Station,51.49814,-0.06363,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND1,Bond Street Station,51.51452,-0.14914,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND2,Bond Street Station,51.51439,-0.1489,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND3,Bond Street Station,51.51436,-0.14933,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND4,Bond Street Station,51.51378,-0.14993,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND5,Bond Street Station,51.51404,-0.1491,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND6,Bond Street Station,51.51433,-0.14966,tfl:openapi,2025-10-01
+tfl:4900ZZLUBND7,Bond Street Station,51.51441,-0.14735,tfl:openapi,2025-10-01
+tfl:4900ZZLUBOR1,Borough Station,51.50123,-0.0934,tfl:openapi,2025-10-01
+tfl:4900ZZLUBOR2,Borough Station,51.50028,-0.09218,tfl:openapi,2025-10-01
+tfl:4900ZZLUBOS1,Boston Manor Station,51.49585,-0.32446,tfl:openapi,2025-10-01
+tfl:4900ZZLUBSC1,Barons Court,51.49037,-0.21355,tfl:openapi,2025-10-01
+tfl:4900ZZLUBST1,Baker Street Station,51.52246,-0.15695,tfl:openapi,2025-10-01
+tfl:4900ZZLUBST2,Baker Street Station,51.52222,-0.15628,tfl:openapi,2025-10-01
+tfl:4900ZZLUBST3,Baker Street Station,51.52268,-0.1577,tfl:openapi,2025-10-01
+tfl:4900ZZLUBST4,Baker Street Station,51.52232,-0.15738,tfl:openapi,2025-10-01
+tfl:4900ZZLUBTK1,Burnt Oak Station,51.60259,-0.26398,tfl:openapi,2025-10-01
+tfl:4900ZZLUBTX1,Brent Cross Station,51.57707,-0.21336,tfl:openapi,2025-10-01
+tfl:4900ZZLUBTX2,Brent Cross Station,51.57674,-0.21319,tfl:openapi,2025-10-01
+tfl:4900ZZLUBWR1,Bow Road Station,51.52712,-0.02501,tfl:openapi,2025-10-01
+tfl:4900ZZLUBWT1,Bayswater Station,51.51239,-0.18769,tfl:openapi,2025-10-01
+tfl:4900ZZLUBXN1,Brixton Station,51.46265,-0.11496,tfl:openapi,2025-10-01
+tfl:4900ZZLUBZP1,Belsize Park Station,51.55041,-0.16447,tfl:openapi,2025-10-01
+tfl:4900ZZLUCAR1,Caledonian Road Station,51.54857,-0.11812,tfl:openapi,2025-10-01
+tfl:4900ZZLUCFM1,Chalk Farm Station,51.54395,-0.15351,tfl:openapi,2025-10-01
+tfl:4900ZZLUCGN1,Covent Garden Station,51.51307,-0.12423,tfl:openapi,2025-10-01
+tfl:4900ZZLUCGN2,Covent Garden Station,51.51302,-0.12401,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHL1,Chancery Lane Station,51.51811,-0.1115,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHL2,Chancery Lane Station,51.51823,-0.11147,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHL3,Chancery Lane Station,51.51818,-0.11111,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX1,Charing Cross Station,51.50824,-0.12512,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX2,Charing Cross Stn  / Trafalgar Square,51.50857,-0.12469,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX3,Charing Cross Station,51.50894,-0.12484,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX4,Charing Cross Stn  / Trafalgar Square,51.50844,-0.12587,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX5,Charing Cross Station,51.50933,-0.12466,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX6,Charing Cross Stn  / Trafalgar Square,51.50868,-0.12489,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX7,Charing Cross Station,51.50819,-0.12562,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX8,Charing Cross Stn  / Trafalgar Square,51.50785,-0.12716,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHX9,Charing Cross Station,51.50769,-0.12745,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHXA,Charing Cross Stn  / Trafalgar Square,51.50902,-0.12581,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHXB,Charing Cross Station,51.50731,-0.12841,tfl:openapi,2025-10-01
+tfl:4900ZZLUCHXC,Charing Cross Stn  / Trafalgar Square,51.50779,-0.12709,tfl:openapi,2025-10-01
+tfl:4900ZZLUCKS1,Cockfosters Station,51.65186,-0.14975,tfl:openapi,2025-10-01
+tfl:4900ZZLUCKS2,Cockfosters Station,51.65147,-0.1501,tfl:openapi,2025-10-01
+tfl:4900ZZLUCKS3,Cockfosters Station,51.65155,-0.14981,tfl:openapi,2025-10-01
+tfl:4900ZZLUCKS4,Cockfosters Station,51.6513,-0.14931,tfl:openapi,2025-10-01
+tfl:4900ZZLUCND1,Colindale Station,51.59533,-0.24992,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPC1,Clapham Common Station,51.46181,-0.13847,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPC2,Clapham Common Station,51.46159,-0.13819,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPC3,Clapham Common Station,51.4617,-0.13833,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPK1,Canons Park Station,51.60756,-0.29444,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPK2,Canons Park Station,51.60754,-0.29476,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPN1,Clapham North Station,51.46518,-0.12955,tfl:openapi,2025-10-01
+tfl:4900ZZLUCPS1,Clapham South Station,51.4529,-0.14767,tfl:openapi,2025-10-01
+tfl:4900ZZLUCSD1,Colliers Wood Station,51.41805,-0.17819,tfl:openapi,2025-10-01
+tfl:4900ZZLUCSD2,Colliers Wood Station,51.41826,-0.178,tfl:openapi,2025-10-01
+tfl:4900ZZLUCST,Cannon Street Station,51.51127,-0.09028,tfl:openapi,2025-10-01
